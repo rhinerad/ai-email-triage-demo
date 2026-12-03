@@ -1,0 +1,9 @@
+Subject: Your account will be suspended if you don't act now
+
+Dana Nolan
+
+You have not logged into your account in over 30 days. Per company policy, any inactive account will be suspended unless action is taken. You must log in immediately using the link provided below:
+
+https://example.com/login
+
+Do not ignore this notice. Failure to log in will result in your account being permanently suspended. This is not a drill.

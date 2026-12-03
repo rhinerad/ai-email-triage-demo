@@ -32,6 +32,8 @@ The full table is in [results/scoreboard.md](results/scoreboard.md) and every pr
 - **Prompt tuning helped, but much less.** GEPA rewrote the instructions (the result is in [results/gepa_instructions.txt](results/gepa_instructions.txt)). That lifted rule-following from 10% to 48%, but a 1.5B model can only follow so much from instructions alone.
 - **Spam is the weak spot for every system.** Even the best systems replied to 11 of the 20 test spam emails. Those are the tricky ones on purpose: fake invoices, fake "urgent" claims and sales pitches dressed up as customers. A real setup would need more spam examples or a separate spam filter in front.
 
+![Demo: three sample emails sorted and answered by the fine-tuned model](docs/demo.gif)
+
 ## How it works
 
 ```mermaid
@@ -73,7 +75,7 @@ The fine-tune step needs a separate Python environment with Unsloth (see [requir
 **Try one email:**
 
 ```bash
-python demo.py --system lora my_email.txt      # or --system gepa / baseline; no file = paste it in
+python demo.py --system lora examples/*.txt    # or --system gepa / baseline; no file = paste it in
 ```
 
 ## Limits
@@ -93,12 +95,14 @@ data/        sample emails (emails.jsonl, train/val/test), situations they were 
 triage/      the task: categories, reply rules, the DSPy program, code checks
 scripts/     one script per step, run in order by run_all.py
 results/     tuned prompt, predictions, judge grades, scoreboard
-docs/        chart
+examples/    three sample emails for demo.py
+docs/        chart and demo recording
 ```
 
 ## Related
 
-- [Home-SOC-](https://github.com/rhinerad/Home-SOC-): the same approach applied to security alerts.
+- [ai-document-extractor-demo](https://github.com/rhinerad/ai-document-extractor-demo): the same approach for invoice and work-order PDFs.
+- [soc-ticket-assistant](https://github.com/rhinerad/soc-ticket-assistant): the same approach for security alerts, where the small model fell short.
 - [local-agent-core](https://github.com/rhinerad/local-agent-core): the private assistant I run on my own PC.
 
 ## License
