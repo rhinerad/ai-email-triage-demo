@@ -1,0 +1,10 @@
+{
+  "base": "Qwen/Qwen2.5-1.5B-Instruct",
+  "examples": 159,
+  "epochs": 3,
+  "rank": 16,
+  "lr": 0.0002,
+  "train_loss": 0.3530974676211675,
+  "runtime_s": 66.3177,
+  "ollama_model": "email-triage-lora"
+}

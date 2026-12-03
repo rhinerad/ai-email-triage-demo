@@ -1,0 +1,21 @@
+{
+  "student": "qwen2.5:1.5b",
+  "reflection_model": "qwen3:14b",
+  "budget": "auto=light",
+  "train_emails": 120,
+  "val_emails": 40,
+  "val_scores_per_candidate": [
+    0.6906,
+    0.7916000000000001,
+    0.7582,
+    0.609,
+    0.7112,
+    0.725,
+    0.7288,
+    0.7834,
+    0.748,
+    0.7083999999999999
+  ],
+  "best_candidate": 1,
+  "metric_calls": 574
+}

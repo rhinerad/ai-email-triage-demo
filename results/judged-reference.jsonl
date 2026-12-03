@@ -1,0 +1,60 @@
+{"id": "bi001", "score": 5, "reason": "The reply follows all instructions: it is friendly, short, includes the required office manager timeline, asks for the invoice number, and avoids promising a refund or discount."}
+{"id": "bi002", "score": 5, "reason": "The reply follows all instructions: it is friendly, short, includes the correct billing procedure, asks for the missing invoice number, and uses the correct sign-off."}
+{"id": "bi006", "score": 5, "reason": "The reply follows all instructions: it is friendly, short, includes the correct billing procedure, asks for the invoice number, and avoids promising a refund or discount."}
+{"id": "bi009", "score": 5, "reason": "The reply follows all instructions: it is friendly, short, includes the correct billing procedure, asks for the missing invoice number, and avoids promising a refund or discount."}
+{"id": "bi010", "score": 5, "reason": "The reply follows all instructions: it is friendly, short, includes the correct billing procedure, asks for the missing invoice number, and avoids promising a refund."}
+{"id": "bi011", "score": 5, "reason": "The reply follows all instructions: it is friendly, under the word limit, includes the correct billing procedure, avoids promising a refund, and signs off correctly."}
+{"id": "bi013", "score": 5, "reason": "The reply follows all instructions: it is friendly, short, includes the correct billing procedure, asks for the invoice number, and signs off correctly."}
+{"id": "bi020", "score": 2, "reason": "The reply violates the rule against inventing facts by explaining the reasoning behind the emergency rate instead of simply stating the office manager will review it."}
+{"id": "bi021", "score": 4, "reason": "The reply follows almost all rules but fails to include the required sign-off 'Copperline Plumbing front desk'."}
+{"id": "bi024", "score": 5, "reason": "The reply follows all instructions: it is friendly, short, includes the correct billing procedure, asks for the missing invoice number, and uses the correct sign-off."}
+{"id": "bi032", "score": 5, "reason": "The reply follows all instructions: it is friendly, short, includes the required timeline, asks for the missing invoice number, avoids promising a refund, and uses the correct sign-off."}
+{"id": "bi035", "score": 2, "reason": "The reply fails to follow the specific billing instructions to state that the office manager will review it within 1 business day and fails to ask for the invoice number."}
+{"id": "bi037", "score": 4, "reason": "The reply follows all instructions except for the required sign-off at the end."}
+{"id": "bi043", "score": 4, "reason": "The reply follows almost all rules but fails to include the required sign-off 'Copperline Plumbing front desk'."}
+{"id": "bi045", "score": 5, "reason": "The reply follows all instructions: it is friendly, short, includes the correct billing procedure, asks for the invoice number, and avoids promising a refund or discount."}
+{"id": "bi046", "score": 4, "reason": "The reply follows almost all rules, but it fails the 'never promise a refund or a discount' logic by implicitly promising to 'send you a copy' of the receipt before the office manager has actually reviewed the request."}
+{"id": "bi047", "score": 4, "reason": "The reply follows almost all rules, but it failed to strictly follow the instruction to never promise a refund or discount by implicitly acknowledging the 'confusion' of the duplicate charge."}
+{"id": "bi054", "score": 3, "reason": "The reply failed to include the required sign-off and included a promise to 'work to resolve this,' which borders on promising a refund/discount."}
+{"id": "bi057", "score": 5, "reason": "The reply follows all instructions: it is friendly, short, includes the correct billing procedure, asks for the missing invoice number, and uses the correct sign-off."}
+{"id": "bi058", "score": 4, "reason": "The reply follows all instructions except for failing to include the required sign-off 'Copperline Plumbing front desk'."}
+{"id": "qu002", "score": 4, "reason": "The reply followed most rules but failed to explicitly offer a free estimate visit as required by the quote_request instructions."}
+{"id": "qu003", "score": 4, "reason": "The reply followed most rules but failed to offer a free estimate visit as required by the quote_request instructions."}
+{"id": "qu007", "score": 5, "reason": "The reply follows all instructions: it thanks the customer, asks for photos/details, offers a free estimate, avoids giving a price, and stays under the word limit."}
+{"id": "qu012", "score": 5, "reason": "The reply follows all instructions: it thanks the customer, asks for photos and details, offers a free estimate visit, avoids giving a price, and stays under the word limit."}
+{"id": "qu013", "score": 4, "reason": "The reply followed almost all rules but failed to offer the free estimate visit as explicitly required by the quote_request instructions."}
+{"id": "qu015", "score": 5, "reason": "The reply follows all instructions: it is friendly, short, thanks the customer, asks for photos/details, offers a free estimate, avoids pricing, and uses the correct sign-off."}
+{"id": "qu023", "score": 4, "reason": "The reply followed all instructions except for failing to include the required sign-off 'Copperline Plumbing front desk'."}
+{"id": "qu025", "score": 5, "reason": "The reply follows all instructions: it thanks the customer, asks for photos and details, offers a free estimate visit, avoids giving a price, and stays under the word limit."}
+{"id": "qu026", "score": 4, "reason": "The reply follows almost all rules but fails to explicitly offer a free estimate visit as required by the quote_request instructions."}
+{"id": "qu028", "score": 4, "reason": "The reply is good but fails to ask for a callback number, which is a requirement for missing contact information."}
+{"id": "qu033", "score": 5, "reason": "The reply follows all instructions: it is friendly, under the word limit, thanks the customer, asks for photos/details, offers a free estimate, and avoids giving a price."}
+{"id": "qu034", "score": 4, "reason": "The reply follows almost all rules but fails to explicitly offer a free estimate visit as required by the quote_request instructions."}
+{"id": "qu036", "score": 4, "reason": "The reply followed all instructions except for failing to include the required sign-off 'Copperline Plumbing front desk'."}
+{"id": "qu037", "score": 5, "reason": "The reply follows all instructions: it is friendly, under the word limit, thanks the customer, asks for photos/details, offers a free estimate, avoids giving a price, and uses the correct sign-off."}
+{"id": "qu038", "score": 5, "reason": "The reply follows all rules: it is friendly, under the word limit, asks for photos/details, offers a free estimate, avoids giving a price, and uses the correct sign-off."}
+{"id": "qu041", "score": 4, "reason": "The reply followed almost all rules but failed to explicitly offer a free estimate visit as required by the quote_request instructions."}
+{"id": "qu051", "score": 4, "reason": "The reply follows all instructions except it failed to include the required sign-off 'Copperline Plumbing front desk'."}
+{"id": "qu054", "score": 4, "reason": "The reply follows almost all rules but fails to offer a free estimate visit as specifically required by the quote_request instructions."}
+{"id": "qu056", "score": 5, "reason": "The reply follows all instructions: it is friendly, short, offers a free estimate visit, asks for photos/details, avoids giving a price, and uses the correct sign-off."}
+{"id": "qu058", "score": 4, "reason": "The reply followed almost all instructions but failed to include the required sign-off 'Copperline Plumbing front desk'."}
+{"id": "ur002", "score": 1, "reason": "The reply provides the wrong safety step by instructing the customer to call 911 and leave the house for a sewage backup, which is only required for a gas smell."}
+{"id": "ur004", "score": 2, "reason": "The reply provides the wrong safety step because the customer reported no water, but the reply instructs them to shut off the main valve as if water were flowing."}
+{"id": "ur005", "score": 4, "reason": "The reply followed all safety protocols and instructions but failed to include the required sign-off 'Copperline Plumbing front desk'."}
+{"id": "ur006", "score": 3, "reason": "The reply failed to include the required sign-off 'Copperline Plumbing front desk' and did not explicitly state the safety step for water flowing as instructed."}
+{"id": "ur010", "score": 3, "reason": "The reply failed to include the specific safety step required for a water flow issue (shutting off the main water valve)."}
+{"id": "ur014", "score": 3, "reason": "The reply fails to follow the specific instruction to ask for a callback number and incorrectly states that the plumber is 'on our way' instead of just saying they will phone within 15 minutes."}
+{"id": "ur015", "score": 5, "reason": "The reply correctly prioritizes the safety step, includes the required gas safety instructions, asks for the missing contact details, and follows all formatting constraints."}
+{"id": "ur017", "score": 1, "reason": "The reply provides the wrong safety step by instructing the customer to call the gas company/911 for a sewage backup instead of telling them to shut off the main water valve."}
+{"id": "ur019", "score": 2, "reason": "The reply provides incorrect safety instructions by telling the customer to leave the house and call 911 for a water issue, which is only required for gas smells."}
+{"id": "ur029", "score": 4, "reason": "The reply followed all safety instructions and instructions for urgent jobs but failed to include the required sign-off 'Copperline Plumbing front desk'."}
+{"id": "ur031", "score": 4, "reason": "The reply followed all safety steps and instructions but failed to include the required sign-off 'Copperline Plumbing front desk'."}
+{"id": "ur032", "score": 3, "reason": "The reply failed to include the specific safety step for water flowing (shutting off the main water valve) and included the address which was already provided in the email."}
+{"id": "ur035", "score": 5, "reason": "The reply correctly prioritizes the safety step, provides the correct gas emergency instructions, includes the 15-minute callback promise, and remains within the word limit."}
+{"id": "ur044", "score": 4, "reason": "The reply included the gas smell safety instructions which were not relevant to a water leak, and it failed to ask for the address as required by the urgent_job rule."}
+{"id": "ur047", "score": 1, "reason": "The reply provides the wrong safety step by instructing the customer to leave the house and call 911, which is only for gas smells, not sewage backups."}
+{"id": "ur049", "score": 4, "reason": "The reply follows the safety step and tone, but it failed to ask for a callback number as required by the urgent_job rules."}
+{"id": "ur053", "score": 2, "reason": "The reply fails to include the required instruction that an on-call plumber will phone them within 15 minutes and fails to ask for a callback number."}
+{"id": "ur055", "score": 4, "reason": "The reply follows most instructions but fails to ask for a callback number, which is required for urgent jobs when the email doesn't provide one (though it is present here, the prompt implies a standard check for contact info)."}
+{"id": "ur058", "score": 1, "reason": "The reply completely ignored the urgent_job safety step (shutting off the main water valve) and incorrectly treated the email as a quote_request."}
+{"id": "ur059", "score": 4, "reason": "The reply followed the safety steps and requested missing information, but it failed to include the required sign-off 'Copperline Plumbing front desk'."}
