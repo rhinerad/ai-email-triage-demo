@@ -1,0 +1,60 @@
+{"id": "bi001", "score": 3, "reason": "The reply fails to state that the office manager will review the bill within 1 business day as required by the billing rule."}
+{"id": "bi002", "score": 4, "reason": "The reply follows almost all rules but fails to mention that the office manager will be the one reviewing the request."}
+{"id": "bi006", "score": 2, "reason": "The reply fails to follow the specific billing instructions by explaining the fee instead of stating the office manager will review it, and it fails to ask for the invoice number."}
+{"id": "bi009", "score": 2, "reason": "The reply failed to follow the specific billing instructions by inventing an explanation for the rate and failing to state that the office manager will review it within 1 business day."}
+{"id": "bi010", "score": 3, "reason": "The reply fails to state that the office manager will review the bill within 1 business day as required by the billing rule."}
+{"id": "bi011", "score": 1, "reason": "The reply invents facts about the scope of work (water heater/repairs), fails to state that the office manager will review it within 1 business day, and fails to ask for the invoice number."}
+{"id": "bi013", "score": 1, "reason": "The reply violates multiple rules: it invents a fact (sending an attachment), fails to state that the office manager will review it within 1 business day, and fails to ask for the missing invoice number."}
+{"id": "bi020", "score": 2, "reason": "The reply fails to follow the specific billing instructions by failing to mention the office manager's 1-business-day review period and instead attempts to justify the price, which violates the rule against explaining/defending costs."}
+{"id": "bi021", "score": 1, "reason": "The reply violates the 'billing' rule by promising a full refund and fails to state that the office manager will review it within 1 business day."}
+{"id": "bi024", "score": 2, "reason": "The reply fails to follow the specific billing instructions, such as mentioning the office manager's review or asking for an invoice number, and it incorrectly implies the receipt is missing rather than just requesting the invoice number."}
+{"id": "bi032", "score": 1, "reason": "The reply violates the 'billing' rule by promising a refund and fails to state that the office manager will review it within 1 business day."}
+{"id": "bi035", "score": 4, "reason": "The reply follows almost all rules but fails to mention that the office manager will be the one reviewing the request."}
+{"id": "bi037", "score": 1, "reason": "The reply violates the 'billing' rule by promising a payment split and fails to state that the office manager will review the request within 1 business day."}
+{"id": "bi043", "score": 1, "reason": "The reply violates the strict rule against promising a refund and invents a follow-up call that was not authorized."}
+{"id": "bi045", "score": 2, "reason": "The reply fails to follow the specific billing instructions by not mentioning the office manager's 1-business-day review period and instead promises to check the account 'immediately'."}
+{"id": "bi046", "score": 2, "reason": "The reply fails the billing rule by inventing a fact (stating a receipt is unavailable) and fails to follow the specific instruction to state that the office manager will review it within 1 business day."}
+{"id": "bi047", "score": 3, "reason": "The reply fails to state that the office manager will review the bill within 1 business day as required by the billing rule."}
+{"id": "bi054", "score": 1, "reason": "The reply violates the rule against promising a refund and fails to state that the office manager will review the bill within 1 business day."}
+{"id": "bi057", "score": 1, "reason": "The reply fails the billing rule by inventing a fact (claiming no receipt exists) and fails to follow the specific required script regarding the office manager's review."}
+{"id": "bi058", "score": 2, "reason": "The reply fails to state that the office manager will review it within 1 business day and incorrectly promises to 'resolve' the issue, which could be interpreted as a promise of a refund."}
+{"id": "qu002", "score": 5, "reason": "The reply follows all instructions: it is friendly, under the word limit, thanks the customer, asks for photos/details, offers a free estimate visit, and avoids inventing prices or dates."}
+{"id": "qu003", "score": 3, "reason": "The reply invents a fact by mentioning a 'garage' location which was not in the original email."}
+{"id": "qu007", "score": 5, "reason": "The reply follows all rules: it is friendly, under the word limit, thanks the customer, asks for photos/details, offers a free estimate, and does not provide a price."}
+{"id": "qu012", "score": 2, "reason": "The reply invents a specific location (the garage) and specific requirements that were not mentioned in the customer's email."}
+{"id": "qu013", "score": 5, "reason": "The reply follows all instructions: it thanks the customer, asks for photos and details, offers a free estimate, avoids giving a price, and stays under the word limit."}
+{"id": "qu015", "score": 4, "reason": "The reply follows almost all rules but fails to ask for the specific details needed for a repipe (like the size of the home or specific layout) and includes a specific location (the garage) not mentioned in the original email."}
+{"id": "qu023", "score": 2, "reason": "The reply invents a specific location (the garage) and specific requirements that were not mentioned in the customer's email."}
+{"id": "qu025", "score": 5, "reason": "The reply follows all rules: it is friendly, under the word limit, thanks the customer, asks for photos/details, offers a free estimate, and avoids giving a price."}
+{"id": "qu026", "score": 4, "reason": "The reply follows most rules but fails to ask for the specific details needed for the quote as required by the instructions."}
+{"id": "qu028", "score": 2, "reason": "The reply invents a specific location (the garage) that was not mentioned in the customer's email."}
+{"id": "qu033", "score": 5, "reason": "The reply follows all instructions: it is friendly, short, thanks the customer, asks for photos/details, offers a free estimate, avoids giving a price, and uses the correct sign-off."}
+{"id": "qu034", "score": 4, "reason": "The reply follows most rules but fails to ask for photos as specifically required by the quote_request instructions."}
+{"id": "qu036", "score": 2, "reason": "The reply invents a name ('Mr. Fenn') and specific details ('garage', 'obstacles') that were not provided in the original email."}
+{"id": "qu037", "score": 5, "reason": "The reply follows all instructions: it thanks the customer, asks for photos/details, offers a free estimate, avoids giving a price, stays under the word limit, and uses the correct sign-off."}
+{"id": "qu038", "score": 3, "reason": "The reply fails to ask for photos and specific details as required by the quote_request rule."}
+{"id": "qu041", "score": 3, "reason": "The reply invents a specific location (the garage) that was not mentioned in the original email."}
+{"id": "qu051", "score": 3, "reason": "The reply fails to ask for the specific photos and details required by the quote_request rule."}
+{"id": "qu054", "score": 2, "reason": "The reply invents a specific location (the garage) and a name (Carl) that were not provided in the original email."}
+{"id": "qu056", "score": 2, "reason": "The reply fails the 'Never give a price' rule by promising to provide a 'detailed quote' and includes unnecessary fluff about safety and family."}
+{"id": "qu058", "score": 4, "reason": "The reply follows most rules but includes a request for the address and callback number which were only required for urgent jobs, not quote requests."}
+{"id": "ur002", "score": 2, "reason": "The reply fails to include the mandatory safety step of telling the customer to shut off the main water valve for a water flow issue."}
+{"id": "ur004", "score": 2, "reason": "The reply incorrectly includes instructions for a quote request despite the email being an urgent job, and it fails to ask for the customer's address and callback number."}
+{"id": "ur005", "score": 2, "reason": "The reply incorrectly tells the customer to shut off the water valve for a gas smell and fails to mention that an on-call plumber will phone them within 15 minutes."}
+{"id": "ur006", "score": 2, "reason": "The reply includes instructions for a gas smell which is irrelevant to a water leak, and it fails to ask for the customer's address and callback number."}
+{"id": "ur010", "score": 2, "reason": "The reply incorrectly included instructions for a quote request (asking for photos and offering a free estimate) instead of following the specific urgent_job protocol."}
+{"id": "ur014", "score": 1, "reason": "The reply failed to provide the mandatory safety step (shutting off the main water valve) and incorrectly treated an urgent job as a quote request."}
+{"id": "ur015", "score": 2, "reason": "The reply incorrectly includes a quote request section and fails to ask for a callback number as required for urgent jobs."}
+{"id": "ur017", "score": 2, "reason": "The reply incorrectly treats the email as a quote request by asking for photos and offering a free estimate, which violates the urgent_job instructions."}
+{"id": "ur019", "score": 1, "reason": "The reply completely ignores the urgent_job safety instructions and incorrectly applies the billing category response."}
+{"id": "ur029", "score": 2, "reason": "The reply incorrectly includes a quote request section which was not in the customer's email and fails to ask for the customer's address and callback number."}
+{"id": "ur031", "score": 2, "reason": "The reply incorrectly treats the email as a quote request instead of an urgent job, including unnecessary instructions about photos and estimates."}
+{"id": "ur032", "score": 1, "reason": "The reply incorrectly categorized the email as a billing issue and failed to provide the required safety instructions for a sewage backup."}
+{"id": "ur035", "score": 1, "reason": "The reply fails to provide the mandatory safety instructions for a gas smell and incorrectly applies the billing protocol instead of the urgent_job protocol."}
+{"id": "ur044", "score": 2, "reason": "The reply incorrectly identifies the email as a quote request and includes instructions for a quote request, while failing to ask for the required address and callback number."}
+{"id": "ur047", "score": 1, "reason": "The reply completely ignored the urgent_job safety instructions (shutting off the main water valve) and incorrectly treated the email as a quote_request."}
+{"id": "ur049", "score": 1, "reason": "The reply failed to provide the required safety step for a water issue (shutting off the main valve) and invented a callback number not provided in the email."}
+{"id": "ur053", "score": 2, "reason": "The reply fails to put the safety step first and incorrectly claims the team is 'on our way' instead of stating an on-call plumber will phone them within 15 minutes."}
+{"id": "ur055", "score": 2, "reason": "The reply incorrectly includes a quote request section, invents a dispatch status, and fails to ask for a callback number."}
+{"id": "ur058", "score": 2, "reason": "The reply fails to include the mandatory safety step of telling the customer to shut off the main water valve."}
+{"id": "ur059", "score": 2, "reason": "The reply incorrectly includes a quote request section for an urgent job and fails to ask for the customer's address and callback number."}

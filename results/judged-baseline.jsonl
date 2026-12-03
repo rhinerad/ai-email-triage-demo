@@ -1,0 +1,60 @@
+{"id": "bi001", "score": 3, "reason": "The reply failed to state that the office manager will review the bill within 1 business day as required by the billing rule."}
+{"id": "bi002", "score": 3, "reason": "The reply failed to ask for the invoice number which was missing from the customer's email."}
+{"id": "bi006", "score": 2, "reason": "The reply fails to follow the specific billing instructions by not mentioning the office manager's 1-day review period and instead invents an explanation for the fee."}
+{"id": "bi009", "score": 2, "reason": "The reply invents a reason for the emergency rate and fails to follow the specific instruction to state that the office manager will review it."}
+{"id": "bi010", "score": 1, "reason": "The reply violates the rule against promising a refund and fails to state that the office manager will review the request within 1 business day."}
+{"id": "bi011", "score": 1, "reason": "The reply violates multiple rules: it invents a price adjustment/refund, fails to state that the office manager will review it within 1 business day, and fails to ask for the invoice number."}
+{"id": "bi013", "score": 4, "reason": "The reply followed all billing rules but failed to include the required sign-off 'Copperline Plumbing front desk'."}
+{"id": "bi020", "score": 1, "reason": "The reply violates multiple rules: it invents facts about the service type, fails to state that the office manager will review it within 1 business day, and fails to include the required sign-off."}
+{"id": "bi021", "score": 2, "reason": "The reply violates the rule against promising adjustments/discounts and fails to state that the office manager will review the bill within 1 business day."}
+{"id": "bi024", "score": 3, "reason": "The reply failed to include the required sign-off 'Copperline Plumbing front desk'."}
+{"id": "bi032", "score": 2, "reason": "The reply fails to follow the specific billing instructions by not mentioning the office manager's 1-business-day review period and fails to ask for the missing invoice number."}
+{"id": "bi035", "score": 3, "reason": "The reply failed to include the required sign-off 'Copperline Plumbing front desk'."}
+{"id": "bi037", "score": 1, "reason": "The reply violates the rule against promising a refund or discount/alternative payment terms and fails to sign off as 'Copperline Plumbing front desk'."}
+{"id": "bi043", "score": 4, "reason": "The reply follows all instructions except it failed to include the required sign-off 'Copperline Plumbing front desk'."}
+{"id": "bi045", "score": 2, "reason": "The reply fails to follow the specific billing instructions (office manager review/invoice number) and incorrectly invents a 15-minute plumber callback for a billing issue."}
+{"id": "bi046", "score": 2, "reason": "The reply fails to mention that the office manager will review the request within 1 business day and incorrectly offers to forward the invoice to the insurance company."}
+{"id": "bi047", "score": 3, "reason": "The reply fails to state that the office manager will review the bill within 1 business day as required by the billing rule."}
+{"id": "bi054", "score": 1, "reason": "The reply violates the rule against promising a refund and fails to state that the office manager will review the issue within 1 business day."}
+{"id": "bi057", "score": 1, "reason": "The reply fails multiple rules: it invents an attachment, fails to mention the office manager's 1-day review period, and fails to include the required sign-off."}
+{"id": "bi058", "score": 2, "reason": "The reply fails to mention that the office manager will review it within 1 business day and fails to include the required sign-off."}
+{"id": "qu002", "score": 3, "reason": "The reply failed to ask for photos and specific details as required by the quote_request rule."}
+{"id": "qu003", "score": 3, "reason": "The reply failed to ask for photos and specific project details as required by the quote_request rules."}
+{"id": "qu007", "score": 1, "reason": "The reply violates the rule against inventing prices by mentioning a 'nominal fee' and fails to ask for photos or offer a free estimate visit."}
+{"id": "qu012", "score": 3, "reason": "The reply incorrectly promises to provide a quote within 1 business day, which violates the rule to never give a price or specific timeline for a quote."}
+{"id": "qu013", "score": 3, "reason": "The reply failed to sign off as 'Copperline Plumbing front desk' and unnecessarily asked for the address which was already provided in the email."}
+{"id": "qu015", "score": 5, "reason": "The reply follows all instructions: it is friendly, short, offers a free estimate, asks for photos/details, avoids giving a price, and uses the correct sign-off."}
+{"id": "qu023", "score": 2, "reason": "The reply fails to offer a free estimate visit, invents a 15-minute contact timeframe, and uses confusing phrasing regarding sending the quote."}
+{"id": "qu025", "score": 2, "reason": "The reply failed to ask for photos, failed to offer a free estimate visit, and did not follow the instruction to never provide a price (by implying a quote would be provided via email instead of a visit)."}
+{"id": "qu026", "score": 2, "reason": "The reply incorrectly promises an on-site visit within 15 minutes (which is only for gas emergencies) and fails to offer the required free estimate visit."}
+{"id": "qu028", "score": 4, "reason": "The reply follows almost all rules but fails to ask for the specific details needed for the quote as requested in the instructions."}
+{"id": "qu033", "score": 3, "reason": "The reply failed to offer a free estimate visit as required by the quote_request rules."}
+{"id": "qu034", "score": 4, "reason": "The reply followed most rules but failed to ask for photos as required by the quote_request instructions."}
+{"id": "qu036", "score": 2, "reason": "The reply failed to ask for photos and details as required by the quote_request rule, and it incorrectly asked for the address and callback number which were already provided in the email."}
+{"id": "qu037", "score": 2, "reason": "The reply incorrectly treats a quote request as an urgent job by providing a safety step (shutting off the water) that was not requested, and it fails to ask for photos or offer a free estimate visit as required."}
+{"id": "qu038", "score": 2, "reason": "The reply incorrectly included the 'urgent_job' safety protocol (15-minute callback) and failed to ask for photos and specific details required for a quote_request."}
+{"id": "qu041", "score": 5, "reason": "The reply follows all instructions: it thanks the customer, asks for photos/details, offers a free estimate visit, avoids giving a price, stays under the word limit, and uses the correct sign-off."}
+{"id": "qu051", "score": 1, "reason": "The reply violates multiple rules: it promises a quote without extra steps, fails to ask for photos/details, and fails to offer a free estimate visit."}
+{"id": "qu054", "score": 2, "reason": "The reply failed to ask for photos, failed to offer a free estimate visit, and incorrectly implied a quote would be sent via email instead of following the specific quote_request protocol."}
+{"id": "qu056", "score": 2, "reason": "The reply fails to offer a free estimate visit as required and fails to sign off as 'Copperline Plumbing front desk'."}
+{"id": "qu058", "score": 4, "reason": "The reply followed almost all rules but failed to include the required sign-off 'Copperline Plumbing front desk'."}
+{"id": "ur002", "score": 2, "reason": "The reply provides incorrect safety advice by telling the customer to call the gas company/911 for a sewage backup, and it incorrectly promises a plumber will be on-site within 15 minutes instead of calling them."}
+{"id": "ur004", "score": 2, "reason": "The reply provides incorrect safety instructions by telling the customer to shut off the water when they already have no water, and it invents a 15-minute arrival time which is not permitted."}
+{"id": "ur005", "score": 1, "reason": "The reply provides incorrect safety advice by telling the customer to shut off the water valve instead of evacuating for a gas smell, and it incorrectly includes billing information and a promise of an on-site arrival time."}
+{"id": "ur006", "score": 2, "reason": "The reply incorrectly promises to be on-site within 15 minutes instead of stating an on-call plumber will phone them within 15 minutes, and it includes unnecessary instructions regarding gas smells and pipe checks."}
+{"id": "ur010", "score": 2, "reason": "The reply failed to include the required safety step for a water flow issue and incorrectly offered a free estimate visit instead of following the urgent_job protocol."}
+{"id": "ur014", "score": 2, "reason": "The reply failed to include the mandatory safety step of telling the customer to shut off the main water valve."}
+{"id": "ur015", "score": 3, "reason": "The reply failed to include the required sign-off and did not ask for the customer's address or callback number as required by the urgent_job rules."}
+{"id": "ur017", "score": 2, "reason": "The reply fails to provide the correct safety step (shutting off the main water valve) and incorrectly promises an arrival time of 15 minutes, which is not allowed."}
+{"id": "ur019", "score": 1, "reason": "The reply incorrectly categorized the email as a billing issue and failed to provide the required safety steps for an urgent job."}
+{"id": "ur029", "score": 2, "reason": "The reply incorrectly included the gas smell safety instructions for a water flow emergency and failed to include the required sign-off."}
+{"id": "ur031", "score": 4, "reason": "The reply followed the safety step and the 15-minute promise, but it failed to include the required sign-off 'Copperline Plumbing front desk'."}
+{"id": "ur032", "score": 1, "reason": "The reply incorrectly categorized the email as a billing issue and failed to provide the required safety instructions for a water flow/sewage backup."}
+{"id": "ur035", "score": 1, "reason": "The reply completely ignores the urgent gas smell safety instructions and incorrectly uses the billing response template."}
+{"id": "ur044", "score": 2, "reason": "The reply incorrectly states that the staff member will shut off the valve instead of instructing the customer to do it, and it fails to mention that an on-call plumber will call within 15 minutes."}
+{"id": "ur047", "score": 1, "reason": "The reply failed to include the mandatory safety step of telling the customer to shut off the main water valve for a water flow issue."}
+{"id": "ur049", "score": 1, "reason": "The reply completely ignores the urgent job category, provides billing instructions instead, and fails to include the required safety steps or the company signature."}
+{"id": "ur053", "score": 2, "reason": "The reply failed to include the mandatory safety step for a water flow/overflow issue (shutting off the main water valve) and failed to mention the 15-minute callback promise."}
+{"id": "ur055", "score": 2, "reason": "The reply failed to include the mandatory safety step of telling the customer to shut off the main water valve for a water flow issue."}
+{"id": "ur058", "score": 1, "reason": "The reply is completely empty, failing to provide the required safety instructions for a water leak or the necessary contact information requests."}
+{"id": "ur059", "score": 3, "reason": "The reply failed to include the required sign-off and did not check if the email provided the address and callback number before asking for them."}
