@@ -68,7 +68,7 @@ python run_all.py
 
 `run_all.py` runs every step in order and skips any step whose output already exists, so you can stop it and start it again. The sample data and results are already in the repo; delete `results/` to score again, or pass `--fresh` to redo everything (writing the data takes a few hours).
 
-The fine-tune step needs a separate Python environment with Unsloth (see [requirements-train.txt](requirements-train.txt)). Point `TRAIN_PYTHON` at it before running `run_all.py`. Model names and the Ollama address can be changed in a `.env` file (see [.env.example](.env.example)).
+The fine-tune step needs a separate Python environment with Unsloth (see [requirements-train.txt](requirements-train.txt)). Point `TRAIN_PYTHON` at it before running `run_all.py`. Model names and the Ollama address are environment variables; [.env.example](.env.example) lists them with their defaults.
 
 **Try one email:**
 
